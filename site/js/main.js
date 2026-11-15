@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (lastFocus) lastFocus.focus();
   }
   document.addEventListener('click', function (ev) {
-    var btn = ev.target.closest('.menu-item-img');
+    var btn = ev.target.closest('.menu-item-img, .menu-banner');
     if (!btn) return;
     var img = btn.querySelector('img');
     lastFocus = btn;

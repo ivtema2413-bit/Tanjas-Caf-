@@ -1266,6 +1266,9 @@ body {
 /* Bild neben der Liste (z. B. Glühwein) */
 .menu-banner {
   float: right;
+  cursor: zoom-in;
+  background: none;
+  padding: 0;
   border: 2px solid var(--gold-pale);
   border-radius: 8px;
   width: 230px;
@@ -1360,4 +1363,21 @@ body {
     Great Vibes,
     cursive;
   font-size: 2rem;
+}
+
+.menu-banner.group-banner {
+  width: 190px;
+  margin-top: 0.25rem;
+}
+.menu-subcategory::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+@media (max-width: 768px) {
+  .menu-banner.group-banner {
+    float: right;
+    width: 110px;
+    margin: 0 0 0.75rem 1rem;
+  }
 }

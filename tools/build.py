@@ -83,6 +83,8 @@ def group_html(group):
         parts.append(
             f'<div class="menu-subcategory"><div class="menu-subcategory-title">{e(group["title"])}</div>'
         )
+    if group.get("banner"):
+        parts.append(img_tag(group["banner"], group.get("title") or "Foto", "menu-banner group-banner"))
     if group.get("note"):
         parts.append(f'<p class="menu-note">{e(group["note"])}</p>')
     if group.get("cols"):
@@ -105,9 +107,7 @@ def category_html(cat, active):
         f'class="menu-panel{" active" if active else ""}"><div>'
     ]
     if cat.get("banner"):
-        parts.append(
-            f'<div class="menu-banner"><img src="/img/menu/{cat["banner"]}.jpg" alt="{e(cat["title"])}" loading="lazy"/></div>'
-        )
+        parts.append(img_tag(cat["banner"], cat["title"], "menu-banner"))
     parts.append(f'<div class="menu-category-title">{e(cat["title"])}</div>')
     if cat.get("subtitle"):
         parts.append(f'<div class="menu-category-subtitle">{e(cat["subtitle"])}</div>')
