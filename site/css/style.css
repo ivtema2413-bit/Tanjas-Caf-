@@ -1158,3 +1158,206 @@ body {
   syntax: "*";
   inherits: false;
 }
+
+/* ===== Ergänzungen 2026-11: Fotos, neue Kategorien, Lightbox ===== */
+.menu-tab {
+  position: relative;
+}
+.menu-tab-badge {
+  background: var(--gold);
+  color: var(--white);
+  letter-spacing: 0.06em;
+  vertical-align: top;
+  border-radius: 999px;
+  margin-left: 0.4rem;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.58rem;
+}
+.menu-tab.active .menu-tab-badge {
+  background: var(--gold-light);
+  color: var(--green-dark);
+}
+
+/* Positionen mit Foto */
+.menu-item.has-img {
+  align-items: center;
+}
+.menu-item.has-img .menu-item-left {
+  flex: 1;
+}
+.menu-item-img {
+  border: 2px solid var(--gold-pale);
+  cursor: zoom-in;
+  background: var(--cream-dark);
+  border-radius: 6px;
+  flex-shrink: 0;
+  width: 104px;
+  height: 78px;
+  padding: 0;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s,
+    border-color 0.25s;
+  overflow: hidden;
+  box-shadow: 0 2px 10px #1a382814;
+}
+.menu-item-img img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.menu-item-img:hover,
+.menu-item-img:focus-visible {
+  border-color: var(--gold);
+  outline: none;
+  transform: scale(1.04);
+  box-shadow: 0 6px 20px #1a382833;
+}
+
+/* Hervorgehobene Position (Brunch) */
+.menu-item.featured {
+  background: var(--cream);
+  border: 1px solid var(--gold-pale);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 6px 6px 0;
+  gap: 1.5rem;
+  padding: 1.25rem;
+}
+.menu-item.featured .menu-item-img {
+  width: 220px;
+  height: 165px;
+}
+.menu-item.featured .menu-item-name {
+  font-size: 1.25rem;
+}
+.menu-item.featured .menu-item-price {
+  text-align: right;
+  font-size: 1.6rem;
+}
+.menu-item-price-sub {
+  color: var(--text-mid);
+  font-family: Lato, sans-serif;
+  font-size: 0.75rem;
+  font-style: italic;
+  font-weight: 400;
+  display: block;
+}
+
+.menu-note {
+  color: var(--text-mid);
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+.menu-footnote {
+  border-top: 1px solid var(--cream-deeper);
+  color: var(--text-mid);
+  text-align: center;
+  margin-top: 1rem;
+  padding-top: 1.25rem;
+  font-family:
+    Cormorant Garamond,
+    serif;
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+/* Bild neben der Liste (z. B. Glühwein) */
+.menu-banner {
+  float: right;
+  border: 2px solid var(--gold-pale);
+  border-radius: 8px;
+  width: 230px;
+  margin: 0 0 1.5rem 2.5rem;
+  overflow: hidden;
+  box-shadow: 0 8px 28px #1a382826;
+}
+.menu-banner img {
+  width: 100%;
+  display: block;
+}
+.menu-panel > div::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+@media (max-width: 768px) {
+  /* Tabs als wischbare Leiste */
+  .menu-tabs {
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    flex-wrap: nowrap;
+    margin: 0 -1.5rem 2rem;
+    padding: 0 1.5rem 0.25rem;
+    overflow-x: auto;
+  }
+  .menu-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .menu-tab {
+    white-space: nowrap;
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+  .menu-item-img {
+    width: 76px;
+    height: 60px;
+  }
+  .menu-item.has-img {
+    gap: 0.8rem;
+  }
+  .menu-item.featured {
+    flex-wrap: wrap;
+  }
+  .menu-item.featured .menu-item-img {
+    width: 100%;
+    height: 190px;
+  }
+  .menu-item.featured .menu-item-left {
+    flex-basis: 100%;
+  }
+  .menu-item.featured .menu-item-price {
+    text-align: left;
+  }
+  .menu-banner {
+    float: none;
+    width: 180px;
+    margin: 0 auto 1.5rem;
+  }
+}
+
+/* Lightbox */
+.lightbox {
+  z-index: 200;
+  cursor: zoom-out;
+  background: #0f2218eb;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  animation: 0.25s both panelFade;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+.lightbox[hidden] {
+  display: none;
+}
+.lightbox img {
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+  max-width: min(92vw, 640px);
+  max-height: 75vh;
+  box-shadow: 0 20px 60px #00000080;
+}
+.lightbox-caption {
+  color: var(--gold-light);
+  text-align: center;
+  font-family:
+    Great Vibes,
+    cursive;
+  font-size: 2rem;
+}

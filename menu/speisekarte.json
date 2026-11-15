@@ -1,0 +1,1362 @@
+[
+ {
+  "tab": "Frühstück",
+  "id": "fruehstueck",
+  "new": true,
+  "title": "Frühstück",
+  "subtitle": "Den ganzen Tag genießen",
+  "groups": [
+   {
+    "title": "Frühstück",
+    "items": [
+     {
+      "name": "Kleines Frühstück",
+      "desc": "1 Brötchen, Butter, Marmelade oder Honig, 2 Scheiben Käse",
+      "price": "6,90 €",
+      "img": "fruehstueck-klein"
+     },
+     {
+      "name": "Klassisches Frühstück",
+      "desc": "2 Brötchen, Butter, Marmelade, 2 Scheiben Käse, Schinken, Salami und 1 gekochtes Ei",
+      "price": "11,90 €",
+      "img": "fruehstueck-klassisch"
+     },
+     {
+      "name": "Tanja Frühstück",
+      "desc": "2 Brötchen, Butter, Marmelade, 2 Scheiben Käse, 2 Scheiben Schinken, 2 Scheiben Salami, Rührei aus 2 Eiern, Tomaten und Gurken",
+      "price": "14,90 €",
+      "img": "fruehstueck-tanja"
+     },
+     {
+      "name": "Süßes Frühstück",
+      "desc": "1 Croissant, 1 frisches Brötchen, Butter, Marmelade, Honig, frische Früchte und 2 Amarettini",
+      "price": "8,90 €",
+      "img": "fruehstueck-suess"
+     },
+     {
+      "name": "Mediterranes Frühstück",
+      "desc": "Zwei geröstete Ciabattascheiben mit Mozzarella, frischen Tomaten, italienischer Salami, Oliven, Basilikum und Olivenöl",
+      "price": "12,90 €",
+      "img": "fruehstueck-mediterran"
+     }
+    ]
+   },
+   {
+    "title": "Eierspeisen",
+    "items": [
+     {
+      "name": "Rührei",
+      "desc": "Aus 3 Eiern, mit Brötchen und Butter",
+      "price": "7,90 €",
+      "img": "ruehrei"
+     },
+     {
+      "name": "Spiegeleier",
+      "desc": "2 Spiegeleier, mit 2 Scheiben Brot und Butter",
+      "price": "7,90 €",
+      "img": "spiegeleier"
+     }
+    ],
+    "extras": {
+     "title": "Gerne können Sie Ihre Eierspeise ergänzen",
+     "items": [
+      {
+       "name": "Tomaten",
+       "price": "+ 1,50 €"
+      },
+      {
+       "name": "Schinken",
+       "price": "+ 2,00 €"
+      }
+     ]
+    }
+   },
+   {
+    "title": "Extras",
+    "items": [],
+    "extras": {
+     "title": "Zum Frühstück dazu",
+     "items": [
+      {
+       "name": "Gekochtes Ei",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Croissant",
+       "price": "1,80 €"
+      },
+      {
+       "name": "Brötchen",
+       "price": "1,00 €"
+      },
+      {
+       "name": "Butter",
+       "price": "0,80 €"
+      },
+      {
+       "name": "Marmelade",
+       "price": "0,80 €"
+      },
+      {
+       "name": "Honig",
+       "price": "0,80 €"
+      }
+     ]
+    }
+   },
+   {
+    "title": "Frühstücksbrunch für Vier",
+    "note": "Nur auf Vorbestellung – ideal für Familie oder Freunde.",
+    "items": [
+     {
+      "name": "Frühstücksbrunch für 4 Personen",
+      "desc": "Käseplatte mit verschiedenen Käsesorten, Mozzarella und Blauschimmelkäse · Wurstplatte mit Schinken, Salami und Aufschnitt · Aufstriche: Butter, Marmelade und Honig · verschiedene frische Brötchen aus dem Ofen · gekochte Eier",
+      "price": "66,00 €",
+      "img": "brunch",
+      "featured": true,
+      "sub": "= 16,50 € pro Person"
+     }
+    ]
+   }
+  ],
+  "footnote": "Alle Frühstücksangebote sind den ganzen Tag erhältlich. Getränke bestellen Sie bitte separat."
+ },
+ {
+  "tab": "Vorspeisen",
+  "title": "Vorspeisen",
+  "subtitle": "Suppen · Bruschetta · Salate",
+  "groups": [
+   {
+    "title": "Suppen",
+    "items": [
+     {
+      "name": "Rote-Linsen-Suppe",
+      "price": "6,00 €"
+     },
+     {
+      "name": "Tomatensuppe",
+      "price": "6,00 €"
+     },
+     {
+      "name": "Mediterrane Hühnersuppe mit Quinoa",
+      "price": "7,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Bruschetta",
+    "items": [
+     {
+      "name": "Bruschetta Classico",
+      "desc": "Ciabatta, Tomaten, Rucola, Olivenöl",
+      "price": "5,00 €"
+     },
+     {
+      "name": "Bruschetta Mediterran",
+      "desc": "Ciabatta, Frischkäse, Peperoni, Oliven & getrocknete Tomaten",
+      "price": "6,50 €"
+     },
+     {
+      "name": "Bruschetta Gamberetti",
+      "desc": "Ciabatta, Tomaten, Garnelen, Rucola, Olivenöl",
+      "price": "6,50 €"
+     },
+     {
+      "name": "Bruschetta Tonno",
+      "desc": "Ciabatta, Frischkäse, Thunfisch, Oliven, rote Zwiebeln und Zitrone",
+      "price": "6,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Salate",
+    "note": "Zu allen Salaten wahlweise Knoblauch- oder Kräuterdressing",
+    "items": [
+     {
+      "name": "Gemischter Salat",
+      "desc": "Blattsalat, Gemüse",
+      "price": "8,00 €"
+     },
+     {
+      "name": "Thunfisch Salat",
+      "desc": "Gemischter Salat, Thunfisch, Zwiebeln",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Hawaii Salat",
+      "desc": "Gemischter Salat, Hinterschinken, Ananas, Käse",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Griechischer Salat",
+      "desc": "Gemischter Salat, Oliven, Zwiebeln, Weißkäse",
+      "price": "9,50 €"
+     }
+    ]
+   }
+  ],
+  "id": "vorspeisen"
+ },
+ {
+  "tab": "Pasta",
+  "title": "Pasta",
+  "subtitle": "Penne oder Tagliatelle",
+  "groups": [
+   {
+    "title": "",
+    "items": [
+     {
+      "name": "Pomodoro",
+      "desc": "Tomatensauce, Kirschtomaten, Zwiebeln",
+      "price": "8,90 €"
+     },
+     {
+      "name": "Arrabiata",
+      "desc": "Tomatensauce, Knoblauch, Zwiebeln, Chili",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Carbonara",
+      "desc": "Vorderschinken, Zwiebeln, Sahne, Eigelb, Petersilie, Grana Padano D.O.P",
+      "price": "11,90 €"
+     },
+     {
+      "name": "Bolognese",
+      "desc": "Rindfleisch, Tomatensauce, Kirschtomaten, Zwiebeln, Karotten",
+      "price": "11,90 €"
+     },
+     {
+      "name": "Smoked Salmon Carbonara",
+      "desc": "Räucherlachs, Zwiebeln, Sahne, Eigelb, Petersilie, Grana Padano D.O.P",
+      "price": "12,90 €"
+     }
+    ],
+    "extras": {
+     "title": "Extras für Ihre Pasta",
+     "items": [
+      {
+       "name": "Zwiebel",
+       "price": "0,50 €"
+      },
+      {
+       "name": "Rucola",
+       "price": "1,00 €"
+      },
+      {
+       "name": "Spinat",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Mozzarella",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Hähnchenbrustfleisch",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Garnelen",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Mais",
+       "price": "1,00 €"
+      },
+      {
+       "name": "Meeresfrüchte",
+       "price": "1,50 €"
+      }
+     ]
+    }
+   }
+  ],
+  "id": "pasta"
+ },
+ {
+  "tab": "Al Forno",
+  "title": "Al Forno",
+  "subtitle": "Überbackenes aus dem Ofen",
+  "groups": [
+   {
+    "title": "",
+    "items": [
+     {
+      "name": "Pasta al Forno Bolognese",
+      "desc": "Penne, hausgemachte Bolognese, cremige Sauce, mit Käse überbacken",
+      "price": "12,90 €"
+     },
+     {
+      "name": "Kartoffel-Brokkoli-Gratin",
+      "desc": "Kartoffeln, Brokkoli, cremige Sahnesauce, mit Käse überbacken",
+      "price": "12,90 €"
+     },
+     {
+      "name": "Kartoffel-Brokkoli-Gratin mit Lachs",
+      "desc": "Kartoffeln, Brokkoli, frischer Lachs, cremige Sahnesauce, mit Käse überbacken",
+      "price": "13,90 €"
+     }
+    ],
+    "extras": {
+     "title": "Extras für Ihr Al Forno-Gericht",
+     "items": [
+      {
+       "name": "Spinat",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Hähnchenbrustfleisch",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Meeresfrüchte",
+       "price": "1,50 €"
+      }
+     ]
+    }
+   }
+  ],
+  "id": "al-forno"
+ },
+ {
+  "tab": "Pizza",
+  "title": "Pizza",
+  "subtitle": "28 cm Durchmesser",
+  "groups": [
+   {
+    "title": "",
+    "items": [
+     {
+      "name": "Margherita",
+      "desc": "Tomatensauce, Mozzarella",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Salami",
+      "desc": "Tomatensauce, Mozzarella, Salami Milano",
+      "price": "10,50 €"
+     },
+     {
+      "name": "Hawaii",
+      "desc": "Tomatensauce, Ananas, Vorderschinken, Mozzarella",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Hollandaise",
+      "desc": "Hähnchenbrustfleisch, Brokkoli, Sauce Hollandaise, Mozzarella",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Diavolo",
+      "desc": "Tomatensauce, Salami, Paprika, Peperoni, Zwiebeln, Mozzarella",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Schinken",
+      "desc": "Tomatensauce, Vorderschinken, Mozzarella",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Frutti di Mare",
+      "desc": "Tomatensauce, Meeresfrüchte, Knoblauch, Mozzarella",
+      "price": "13,50 €"
+     },
+     {
+      "name": "Chicken",
+      "desc": "Tomatensauce, Hähnchenbrustfleisch, Zwiebeln, Knoblauch, Ingwer, Mozzarella",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Salmone",
+      "desc": "Tomatensauce, Lachs, Spinat, Zwiebeln, Mozzarella",
+      "price": "13,50 €"
+     },
+     {
+      "name": "La Bella",
+      "desc": "Tomatensauce, Brokkoli, Artischocken, Erbsen, Peperoni, Zwiebeln, Ingwer, Knoblauch, Mozzarella",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Quattro Formaggi",
+      "desc": "Tomatensauce, Mozzarella, Gorgonzola, Edamer, Parmesan",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Solo Mio",
+      "desc": "Tomatensauce, Vorderschinken, Spinat, Zwiebeln, Mozzarella, Spiegelei",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Wunsch-Pizza",
+      "desc": "4 Beläge nach Ihrer Wahl",
+      "price": "13,50 €"
+     }
+    ],
+    "extras": {
+     "title": "Extras für Ihre Pizza",
+     "items": [
+      {
+       "name": "Zwiebel",
+       "price": "0,50 €"
+      },
+      {
+       "name": "Rucola",
+       "price": "1,00 €"
+      },
+      {
+       "name": "Champignons",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Salami",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Thunfisch",
+       "price": "1,50 €"
+      },
+      {
+       "name": "Jalapeños",
+       "price": "0,80 €"
+      },
+      {
+       "name": "Mais",
+       "price": "1,00 €"
+      },
+      {
+       "name": "Meeresfrüchte",
+       "price": "1,50 €"
+      }
+     ]
+    }
+   }
+  ],
+  "id": "pizza"
+ },
+ {
+  "tab": "Deutsche Gerichte",
+  "title": "Deutsche Gerichte",
+  "subtitle": "Herzhafte Klassiker",
+  "groups": [
+   {
+    "title": "",
+    "items": [
+     {
+      "name": "Bauernfrühstück",
+      "desc": "Gebratene Kartoffeln, Schinkenspeck, Zwiebeln, Ei – dazu Salatbeilage",
+      "price": "9,90 €"
+     },
+     {
+      "name": "Schnitzel paniert",
+      "desc": "Paniertes Schweineschnitzel, Pommes Frites – dazu Salatbeilage",
+      "price": "12,50 €"
+     },
+     {
+      "name": "Schnitzel Hawaii",
+      "desc": "Schweineschnitzel, Pommes Frites, Ananas, mit Käse überbacken – dazu Salatbeilage",
+      "price": "13,50 €"
+     },
+     {
+      "name": "Fisch paniert",
+      "desc": "Panierter Fisch (Scholle), Pommes Frites – dazu Salatbeilage",
+      "price": "13,50 €"
+     }
+    ]
+   }
+  ],
+  "id": "deutsche-gerichte"
+ },
+ {
+  "tab": "Kindermenü",
+  "title": "Kindermenü",
+  "subtitle": "Für unsere kleinen Gäste",
+  "groups": [
+   {
+    "title": "Hauptspeisen",
+    "items": [
+     {
+      "name": "Pizza Margherita",
+      "desc": "20 cm Ø – Tomatensauce, Mozzarella",
+      "price": "8,00 €"
+     },
+     {
+      "name": "Pizza Salami",
+      "desc": "20 cm Ø – Tomatensauce, Mozzarella, Salami Milano",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Pizza Schinken",
+      "desc": "20 cm Ø – Tomatensauce, Vorderschinken, Mozzarella",
+      "price": "10,50 €"
+     },
+     {
+      "name": "Pasta Pomodoro",
+      "desc": "Nudeln, Tomatensauce, Kirschtomaten, Zwiebeln",
+      "price": "7,90 €"
+     },
+     {
+      "name": "Pasta Bolognese",
+      "desc": "Nudeln, Rindfleisch, Tomatensauce, Kirschtomaten, Zwiebeln, Karotten",
+      "price": "10,50 €"
+     },
+     {
+      "name": "Pasta mit Käse",
+      "desc": "Nudeln mit Butter und Käse",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Chicken Nuggets mit Pommes Frites",
+      "price": "8,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Kinder-Eisbecher",
+    "items": [
+     {
+      "name": "Kugel Eis",
+      "price": "2,00 €"
+     },
+     {
+      "name": "Pinocchio Eisbecher",
+      "desc": "2 Kugeln Eis mit Waffel, Smarties, Soße und Sahnehaube",
+      "price": "6,00 €"
+     },
+     {
+      "name": "Biene Maja Eisbecher",
+      "desc": "2 Kugeln Eis mit Waffel, Smarties, Soße und Sahnehaube",
+      "price": "6,00 €"
+     },
+     {
+      "name": "Frecher Früchtebecher",
+      "desc": "2 Kugeln Eis mit saisonalen Früchten",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Spaghetti Kids-Eisbecher",
+      "desc": "2 Kugeln Eis mit Erdbeersoße und weißen Schokoladenraspeln",
+      "price": "6,00 €"
+     }
+    ],
+    "extras": {
+     "title": "Extras",
+     "items": [
+      {
+       "name": "Bunte Streusel / Marshmallows / Smarties",
+       "price": "je 0,50 €"
+      }
+     ]
+    }
+   }
+  ],
+  "id": "kindermenue"
+ },
+ {
+  "tab": "Eis",
+  "title": "Eisspezialitäten",
+  "subtitle": "Eisbecher & Spezialitäten",
+  "groups": [
+   {
+    "title": "Senioren-Portion",
+    "items": [
+     {
+      "name": "Senioren Eisbecher",
+      "desc": "2 Kugeln Eis",
+      "price": "6,50 €"
+     },
+     {
+      "name": "Gemischte Eisbecher",
+      "desc": "3 Kugeln + Sahne",
+      "price": "7,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Klassiker",
+    "items": [
+     {
+      "name": "Erdbeer-Eisbecher",
+      "desc": "Gem. Eis, Sahne, frische Erdbeeren (nach Saison), Erdbeersoße",
+      "price": "8,00 €"
+     },
+     {
+      "name": "Kiwi-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Kiwischeiben, Kiwisoße",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Ananas-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Ananassückchen, Exoticoße",
+      "price": "8,00 €"
+     },
+     {
+      "name": "Mango-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Mangostückchen, Exoticoße",
+      "price": "8,00 €"
+     },
+     {
+      "name": "Früchtetraum-Eisbecher",
+      "desc": "Gemischtes Eis, verschiedene Früchte der Saison, Soßen",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Joghurt-Eisbecher",
+      "desc": "Gem. Eis, frischer Naturjogurt, Früchte und Soßen nach Wahl",
+      "price": "8,60 €"
+     }
+    ]
+   },
+   {
+    "title": "Spezialitäten",
+    "items": [
+     {
+      "name": "Spaghetti-Eisbecher",
+      "desc": "Gemischtes Eis, Früchte und Soßen nach Wahl (auf Anfrage)",
+      "price": "8,90 €"
+     },
+     {
+      "name": "Bananen Split",
+      "desc": "Gemischtes Eis, Sahne, Bananen, Schokosoße, Schokoraspeln",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Krokant-Eisbecher",
+      "desc": "Gemischtes Eis, geriebener Krokant, Honig, Soße, Sahnehaube",
+      "price": "8,90 €"
+     },
+     {
+      "name": "Oreo-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Oreokekse, Schokosoße, Schokoraspeln",
+      "price": "9,20 €"
+     },
+     {
+      "name": "Nuss-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, verschiedene Nüsse, Nusssoße, Nusskrokant",
+      "price": "9,20 €"
+     },
+     {
+      "name": "Schoko-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Schokosoße, Schokoraspeln",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Amarena-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Kirschen, Amarenasoße",
+      "price": "8,90 €"
+     },
+     {
+      "name": "Heiße Liebe",
+      "desc": "Gemischtes Eis, Sahne, heiße Kirschen oder Himbeeren, Soße",
+      "price": "8,90 €"
+     }
+    ]
+   },
+   {
+    "title": "Eisspezialitäten mit Alkohol",
+    "items": [
+     {
+      "name": "Schweden-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Apfelnuss, Eierlikör",
+      "price": "9,90 €"
+     },
+     {
+      "name": "Schwarzwälder-Kirsch-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Kirschen, Kirschlikör, Soße",
+      "price": "9,90 €"
+     },
+     {
+      "name": "Schoko Royal Eisbecher",
+      "desc": "Gemischtes Eis, Eierlikör, Schokosoße, Schokoraspeln",
+      "price": "9,90 €"
+     },
+     {
+      "name": "Baileys-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Baileyslikör, Soße",
+      "price": "9,90 €"
+     },
+     {
+      "name": "After Eight-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Minzlikör, Schokosoße, Schokoraspeln",
+      "price": "9,90 €"
+     },
+     {
+      "name": "Amaretto-Eisbecher",
+      "desc": "Gemischtes Eis, Sahne, Amarettini Kekse, Amarettolikör",
+      "price": "9,90 €"
+     }
+    ]
+   }
+  ],
+  "footnote": "Unser Kugeleis variiert ständig, somit auch Inhaltsstoffe und Allergene. Sie können aber gern eine separat ausliegende Liste einsehen. Fragen Sie bitte hierzu das Servicepersonal.",
+  "id": "eis"
+ },
+ {
+  "tab": "Waffeln",
+  "id": "waffeln",
+  "new": true,
+  "title": "Frische Waffeln",
+  "subtitle": "Fresh Waffles",
+  "groups": [
+   {
+    "title": "",
+    "items": [
+     {
+      "name": "Kirschen",
+      "desc": "Heiße Kirschen, Vanilleeis, Sahne und Fruchtsauce",
+      "price": "8,90 €",
+      "img": "waffel-kirschen"
+     },
+     {
+      "name": "Früchte",
+      "desc": "Frische Früchte, Vanilleeis, Sahne und Fruchtsauce",
+      "price": "9,90 €",
+      "img": "waffel-fruechte"
+     },
+     {
+      "name": "Amarettini",
+      "desc": "Amarettini, Vanilleeis, Sahne und Karamellsauce",
+      "price": "9,90 €",
+      "img": "waffel-amarettini"
+     },
+     {
+      "name": "Krokant",
+      "desc": "Krokant, Vanilleeis, Sahne und Karamellsauce",
+      "price": "7,90 €",
+      "img": "waffel-krokant"
+     },
+     {
+      "name": "Schoko",
+      "desc": "Schokoladensauce, Nutella, Sahne und Schokostreusel",
+      "price": "8,90 €",
+      "img": "waffel-schoko"
+     },
+     {
+      "name": "Oreo",
+      "desc": "Oreo-Kekse, Vanilleeis, Sahne und Schokoladensauce",
+      "price": "9,20 €",
+      "img": "waffel-oreo"
+     },
+     {
+      "name": "Amarena",
+      "desc": "Amarena-Kirschen, Vanilleeis, Sahne und Fruchtsauce",
+      "price": "9,20 €",
+      "img": "waffel-amarena"
+     },
+     {
+      "name": "Italia",
+      "desc": "Erdbeeren, Kiwi, Vanilleeis, Sahne und Fruchtsauce",
+      "price": "9,20 €",
+      "img": "waffel-italia"
+     },
+     {
+      "name": "Banane",
+      "desc": "Frische Bananen, Schokoladeneis, Sahne und Schokoladensauce",
+      "price": "8,90 €",
+      "img": "waffel-banane"
+     },
+     {
+      "name": "Erdbeeren",
+      "desc": "Frische Erdbeeren, Vanilleeis, Sahne und Fruchtsauce",
+      "price": "9,50 €",
+      "img": "waffel-erdbeeren"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "tab": "Getränke",
+  "title": "Getränke",
+  "subtitle": "Heiß · Kalt · Alkoholfrei",
+  "groups": [
+   {
+    "title": "Heiße Getränke",
+    "items": [
+     {
+      "name": "Espresso",
+      "price": "2,70 €"
+     },
+     {
+      "name": "Doppelter Espresso",
+      "price": "4,80 €"
+     },
+     {
+      "name": "Espresso affogato (mit Vanilleeis)",
+      "price": "4,90 €"
+     },
+     {
+      "name": "Latte Macchiato",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Cappuccino",
+      "price": "4,20 €"
+     },
+     {
+      "name": "Cappuccino mit Sahne",
+      "price": "4,40 €"
+     },
+     {
+      "name": "Milchkaffee",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Kaffee Crema",
+      "price": "2,70 €"
+     },
+     {
+      "name": "Koffeinfreier Kaffee",
+      "price": "2,80 €"
+     },
+     {
+      "name": "Heiße Schokolade",
+      "price": "4,20 €"
+     },
+     {
+      "name": "Heiße Schokolade mit Sahne",
+      "price": "5,50 €"
+     },
+     {
+      "name": "Tee – verschiedene Sorten",
+      "price": "2,80 €"
+     },
+     {
+      "name": "Heiße Zitrone",
+      "price": "2,80 €"
+     }
+    ]
+   },
+   {
+    "title": "Heiße Specials mit Alkohol",
+    "items": [
+     {
+      "name": "Espresso corretto",
+      "desc": "mit 4 cl Grappa",
+      "price": "4,00 €"
+     },
+     {
+      "name": "Espresso affogato mit Baileys",
+      "price": "6,50 €"
+     },
+     {
+      "name": "Elefantenkaffee",
+      "desc": "Kaffee, 4 cl Amarula, Sahne",
+      "price": "5,50 €"
+     },
+     {
+      "name": "Irish Café",
+      "desc": "Kaffee, 4 cl Whiskey, Sahne",
+      "price": "5,50 €"
+     },
+     {
+      "name": "Kaffee Amaretto",
+      "desc": "mit Sahne",
+      "price": "5,10 €"
+     },
+     {
+      "name": "Kaffee Baileys",
+      "desc": "mit Sahne",
+      "price": "5,10 €"
+     },
+     {
+      "name": "Tanjas Kaffee",
+      "desc": "Kaffee, 4 cl Eierlikör, Sahne",
+      "price": "5,50 €"
+     },
+     {
+      "name": "Pharisäer",
+      "desc": "Kaffee, 4 cl Rum, Sahne",
+      "price": "5,10 €"
+     },
+     {
+      "name": "Glühwein",
+      "desc": "nach Winter Saison",
+      "price": "4,00 €"
+     },
+     {
+      "name": "Lumumba",
+      "desc": "Kakao, 4 cl Rum, Sahne",
+      "price": "5,10 €"
+     },
+     {
+      "name": "Elefantenschokolade",
+      "desc": "Kakao, 4 cl Amarula, Sahne",
+      "price": "5,50 €"
+     },
+     {
+      "name": "Nordische Schokolade",
+      "desc": "Kakao, 4 cl Wodka, Sahne",
+      "price": "5,20 €"
+     },
+     {
+      "name": "Schokolade After Eight",
+      "desc": "Schokolade, 4 cl Pfefferminzlikör, Sahne",
+      "price": "5,20 €"
+     },
+     {
+      "name": "Tanjas Schokolade",
+      "desc": "Schokolade, 4 cl Eierlikör, Sahne",
+      "price": "5,50 €"
+     },
+     {
+      "name": "Schokolade Amaretto",
+      "desc": "Schokolade, 4 cl Amaretto, Sahne",
+      "price": "5,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Eisgetränke",
+    "items": [
+     {
+      "name": "Milchshake nach Wahl",
+      "desc": "klein / groß",
+      "price": "5,50 € / 7,20 €"
+     },
+     {
+      "name": "Eiskaffee",
+      "price": "6,20 €"
+     },
+     {
+      "name": "Eisschokolade",
+      "price": "6,20 €"
+     },
+     {
+      "name": "Espresso Orange",
+      "price": "5,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Alkoholfreie Getränke",
+    "cols": [
+     "0,2 l",
+     "0,4 l"
+    ],
+    "items": [
+     {
+      "name": "Mineralwasser (medium oder still)",
+      "prices": [
+       "2,80 €",
+       "3,40 €"
+      ]
+     },
+     {
+      "name": "Tonic Water",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Bitter Lemon",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Ginger Ale",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Apfelschorle",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Säfte",
+      "desc": "Apfel, Kirsche, Rhabarber, Orange, Lychee, Weintraube, Guave, Ananas, Tomate",
+      "prices": [
+       "3,50 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Nektar",
+      "desc": "Banane, Mango",
+      "prices": [
+       "3,50 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "KiBa (Kirsch-Banane-Mischung)",
+      "prices": [
+       "3,50 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Coca-Cola",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Fanta",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Sprite",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Spezl",
+      "prices": [
+       "3,20 €",
+       "4,20 €"
+      ]
+     },
+     {
+      "name": "Red Bull",
+      "price": "3,50 €"
+     }
+    ]
+   }
+  ],
+  "id": "getraenke"
+ },
+ {
+  "tab": "Cocktails",
+  "title": "Cocktails & Spirituosen",
+  "subtitle": "Cocktails · Alkoholfrei · Mixgetränke · Shots",
+  "groups": [
+   {
+    "title": "Cocktails mit Alkohol",
+    "items": [
+     {
+      "name": "Swimming Pool",
+      "desc": "Rum weiß, Wodka, Blue Curacao, Kokossirup, Sahne, Ananassaft",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Sex on the Beach",
+      "desc": "Amaretto, Orangensaft, Brandy, Wodka, Preiselbeesirup",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Orgasmus",
+      "desc": "Wodka, Amaretto, Creme de Cacao weiß, Sahne",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Pina Colada (oder Mango / Erdbeer Colada)",
+      "desc": "Rum braun, Rum weiß, Kokossirup, Sahne, Ananassaft",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Tequila Sunrise",
+      "desc": "Tequila, Grenadine, Zitronensaft, Orangensaft",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Lady Killer",
+      "desc": "Gin, Grand Marnier, Grenadine, Zitronensaft, Orangensaft",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Latin Lover",
+      "desc": "Pitu, Tequila, Lemon Juice, Grenadine, Ananassaft",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Margarita",
+      "desc": "Tequila, Cointreau, Limettensaft, Salzrand am Glas",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Pornstar Martini",
+      "desc": "Wodka, Maracuja-Saft, Vanillesirup, Limettensaft, Prosecco (separat)",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Espresso Martini",
+      "desc": "Frischer Espresso, Wodka, Kaffeelikör, Zucker (optional)",
+      "price": "8,50 €"
+     },
+     {
+      "name": "Limoncello Spritz",
+      "desc": "Limoncello, Prosecco, Mineralwasser, Zitronenscheibe",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Aperol Spritz",
+      "desc": "Aperol, Prosecco, Soda, Orangenscheibe",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Erdbeer Spritz",
+      "desc": "Tonic Water, Prosecco, frische Erdbeere, Mineralwasser, frische Minze",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Bombay Punsch",
+      "desc": "Weißer Rum, Gin, Orangensaft, Mangosaft, Ananassaft, Maracujasirup, Limettensaft",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Long Island Ice Tea",
+      "desc": "Wodka, Gin, Rum weiß, Tequila, Triple Sec, Zitronensaft, Cola",
+      "price": "9,50 €"
+     },
+     {
+      "name": "Mai Tai",
+      "desc": "Rum braun, Captain Morgan 73%, Cherry Brandy, Grenadine, Orangensaft",
+      "price": "9,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Cocktails ohne Alkohol",
+    "items": [
+     {
+      "name": "Freshmaker",
+      "desc": "Ginger Ale, Limettensirup, Rohrzucker, Limette",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Sportivo",
+      "desc": "4 exotische Früchte, Pfirsichsaft",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Tropical Sun",
+      "desc": "Grenadine, Kokos, Sahne, Orangensaft, Ananassaft",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Abendsonne",
+      "desc": "Bananensaft, Kirschsaft, Grenadinensirup, Sahne",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Kirschenkuss",
+      "desc": "Kirschsaft, Ananassaft, Maracujasirup",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Pina Colada / Mango Colada / Erdbeer Colada",
+      "desc": "Mit Kokos, Sahne und wahlweise Ananassaft, Mangosaft oder Erdbeersaft",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Baby Love",
+      "desc": "Ananassaft, Bananensaft, Kokossirup, Sahne, Grenadinensirup",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Erdbeer Spritz",
+      "desc": "Tonic Water, frische Erdbeeren, frische Minze",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Himbeer Spritz",
+      "desc": "Tonic Water, Himbeeren, frische Minze",
+      "price": "7,50 €"
+     }
+    ]
+   },
+   {
+    "title": "Spirituosen & Mixgetränke",
+    "cols": [
+     "2 cl",
+     "4 cl"
+    ],
+    "items": [
+     {
+      "name": "Tequila",
+      "prices": [
+       "2,80 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Bacardi",
+      "prices": [
+       "2,80 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Wodka",
+      "prices": [
+       "2,80 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Dooley's",
+      "desc": "5 cl",
+      "price": "4,20 €"
+     },
+     {
+      "name": "Eierlikör",
+      "prices": [
+       "2,80 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Pfefferminzlikör",
+      "prices": [
+       "2,80 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Ramazotti",
+      "prices": [
+       "2,80 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Jägermeister",
+      "prices": [
+       "2,80 €",
+       "4,50 €"
+      ]
+     },
+     {
+      "name": "Ouzo",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Jim Beam",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Ballantines Whisky",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Jack Daniels",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Grappa",
+      "price": "2,80 €"
+     },
+     {
+      "name": "Weinbrand – Cola",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Whiskey Drinks",
+      "desc": "Apfelsaft, Lemon, Cola oder Orangensaft",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Wodka Drinks",
+      "desc": "Apfelsaft, Lemon, Cola, Orangensaft oder Red Bull",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Bacardi Drinks",
+      "desc": "Apfelsaft, Lemon, Cola oder Orangensaft",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Havana Club Cola",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Gin Tonic",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Campari Orange",
+      "price": "7,50 €"
+     },
+     {
+      "name": "Batida Kirsch",
+      "price": "7,50 €"
+     }
+    ]
+   }
+  ],
+  "id": "cocktails"
+ },
+ {
+  "tab": "Glühwein",
+  "id": "gluehwein",
+  "new": true,
+  "seasonal": true,
+  "title": "Unsere Glühwein-Karte",
+  "subtitle": "Warme Wintergetränke",
+  "banner": "gluehwein",
+  "groups": [
+   {
+    "title": "",
+    "items": [
+     {
+      "name": "Erzgebirge Glühwein",
+      "price": "4,00 €"
+     },
+     {
+      "name": "Weißer Glühwein",
+      "price": "4,00 €"
+     },
+     {
+      "name": "Rosé Glühwein",
+      "price": "4,00 €"
+     },
+     {
+      "name": "Birnen-Glühwein",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Heidelbeer-Glühwein",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Apfel-Zimt-Glühwein",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Orange-Ingwer-Glühwein",
+      "price": "4,50 €"
+     },
+     {
+      "name": "Kinderpunsch",
+      "desc": "alkoholfrei",
+      "price": "4,00 €"
+     },
+     {
+      "name": "Weißer Glühwein alkoholfrei",
+      "price": "4,00 €"
+     },
+     {
+      "name": "Eierpunsch",
+      "price": "5,50 €"
+     },
+     {
+      "name": "Jagertee",
+      "price": "5,50 €"
+     }
+    ],
+    "extras": {
+     "title": "Zusätzlicher Alkohol nach Wahl",
+     "items": [
+      {
+       "name": "2 cl",
+       "price": "+ 2,00 €"
+      }
+     ]
+    }
+   }
+  ]
+ }
+]
