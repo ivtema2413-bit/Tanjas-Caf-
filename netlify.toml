@@ -1,0 +1,3 @@
+# Netlify: die Website liegt im Ordner "site", kein Build nötig
+[build]
+  publish = "site"
